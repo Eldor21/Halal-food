@@ -1,0 +1,37 @@
+[
+  {
+    "name": "Chicken Biryani",
+    "category": "Lunch",
+    "price": 12.99,
+    "description": "Aromatic basmati rice cooked with Halal chicken, spices, and herbs.",
+    "image": "images/biryani.png"
+  },
+  {
+    "name": "Beef Kebab",
+    "category": "Dinner",
+    "price": 9.50,
+    "description": "Grilled Halal beef skewers served with pita and salad.",
+    "image": "images/kebab.png"
+  },
+  {
+    "name": "Samosa",
+    "category": "Snacks",
+    "price": 3.00,
+    "description": "Crispy pastry filled with spiced potatoes and peas.",
+    "image": "images/samosa.png"
+  },
+  {
+    "name": "Falafel Wrap",
+    "category": "Lunch",
+    "price": 7.25,
+    "description": "Crispy falafel, tahini, and fresh salad wrapped in flatbread. Vegetarian.",
+    "image": "images/falafel.png"
+  },
+  {
+    "name": "Mango Lassi",
+    "category": "Drinks",
+    "price": 4.00,
+    "description": "Creamy mango yogurt drink — sweet and refreshing.",
+    "image": "images/lassi.png"
+  }
+]
